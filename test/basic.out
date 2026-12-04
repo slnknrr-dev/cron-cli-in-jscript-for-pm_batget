@@ -1,0 +1,19 @@
+-l none: 1
+line 3: /SC MINUTE /MO 15
+line 4: /SC WEEKLY /D MON,TUE,WED,THU,FRI /ST 02:30
+line 5: /SC MONTHLY /D 1 /ST 06:00
+line 5: /SC MONTHLY /D 15 /ST 06:00
+line 5: /SC MONTHLY /D 1 /ST 18:00
+line 5: /SC MONTHLY /D 15 /ST 18:00
+line 6: /SC DAILY /ST 00:00
+-T: 0
+"cron-bad.tab":1: day of month and day of week together cannot be scheduled
+-T bad: 1
+install: 0
+ok task line-3
+ok task line-5-2
+ok job file
+@daily echo daily
+-r: 0
+ok task removed
+-l after: 1
