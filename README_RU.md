@@ -5,7 +5,7 @@ crontab для Windows: задания cron как задачи Планиров
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.2.0 |
+| version | 0.2.1 |
 | category | system |
 | bin | `crontab` |
 | src | `cron.js` `cron.wsf` |

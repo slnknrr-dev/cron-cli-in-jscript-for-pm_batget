@@ -1,5 +1,5 @@
 // cron: crontab for Windows, in JScript, on jslib. Each line of the crontab becomes a task of the Task Scheduler.
-var PKG = "cron", VERSION = "0.2.0";
+var PKG = "cron", VERSION = "0.2.1";
 
 function cronDir() { var d = env("BANIX_CRON_DIR") || (env("APPDATA") + "\\banix\\cron"); return d; }
 function folder() { return env("BANIX_CRON_FOLDER") || "banix-cron"; }

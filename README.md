@@ -5,7 +5,7 @@ crontab for Windows: cron jobs as tasks of the Task Scheduler, written in JScrip
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.2.0 |
+| version | 0.2.1 |
 | category | system |
 | bin | `crontab` |
 | src | `cron.js` `cron.wsf` |
