@@ -5,10 +5,11 @@ crontab for Windows: cron jobs as tasks of the Task Scheduler, written in JScrip
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.2.0 |
 | category | system |
 | bin | `crontab` |
-| asset | `crontab.bat` |
+| src | `cron.js` `cron.wsf` |
+| depends | `jslib` |
 | license | MIT |
 
 ```bat
@@ -28,7 +29,7 @@ BACKUP=D:\backup
 @reboot              echo started >> %TEMP%\boot.log
 ```
 
-`crontab` is in `src/cron.js`, on [jslib][]; CI packs it into one `.bat` file with [batpak][].
+`crontab` is in `src/cron.js`, on [jslib][]; batget installs the sources together with jslib; CI also packs it into one `.bat` file with [batpak][] for use without banix.
 
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 

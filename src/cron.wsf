@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<package>
+<job id="crontab"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="cron.js"/><script language="JScript">main("crontab");</script></job>
+</package>

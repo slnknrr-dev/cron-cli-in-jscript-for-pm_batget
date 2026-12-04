@@ -5,10 +5,11 @@ crontab для Windows: задания cron как задачи Планиров
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.2.0 |
 | category | system |
 | bin | `crontab` |
-| asset | `crontab.bat` |
+| src | `cron.js` `cron.wsf` |
+| depends | `jslib` |
 | license | MIT |
 
 ```bat
@@ -28,7 +29,7 @@ BACKUP=D:\backup
 @reboot              echo started >> %TEMP%\boot.log
 ```
 
-`crontab` — в `src/cron.js`, на [jslib][]; CI упаковывает его в один `.bat` с помощью [batpak][].
+`crontab` — в `src/cron.js`, на [jslib][]; batget ставит исходники вместе с jslib; CI ещё упаковывает его в один `.bat` с помощью [batpak][] для работы без banix.
 
 Пакет [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin) — Unix-подобного окружения для Windows на batch.
 
